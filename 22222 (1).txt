@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Câu lạc bộ Nghệ thuật</title>
+    <style>
+        body { margin:0; font-family:Arial; background:#f2f2f2; }
+        header { background:#6a1b9a; color:white; text-align:center; padding:40px; }
+        nav { background:#333; text-align:center; padding:10px; }
+        nav a { color:white; margin:0 15px; font-weight:bold; text-decoration:none; }
+        nav a:hover { color:#ffca28; }
+        section { background:white; max-width:900px; margin:20px auto; padding:30px; border-radius:8px; }
+        h2 { color:#6a1b9a; }
+        .video-box { position:relative; padding-bottom:56.25%; height:0; }
+        .video-box iframe { position:absolute; width:100%; height:100%; border-radius:8px; }
+        footer { background:#333; color:white; text-align:center; padding:15px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CÂU LẠC BỘ NGHỆ THUẬT</h1>
+    <p>Nơi kết nối đam mê – Thắp sáng sáng tạo</p>
+</header>
+
+<nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#hoatdong">Hoạt động</a>
+    <a href="#video">Video</a>
+    <a href="#lienhe">Liên hệ</a>
+</nav>
+
+<section id="gioithieu">
+    <h2>Giới thiệu</h2>
+    <p>CLB dành cho học sinh yêu thích hội họa, âm nhạc và biểu diễn.</p>
+</section>
+
+<section id="hoatdong">
+    <h2>Hoạt động</h2>
+    <ul>
+        <li>Vẽ tranh – Mỹ thuật</li>
+        <li>Văn nghệ – Múa – Kịch</li>
+        <li>Triển lãm nghệ thuật</li>
+    </ul>
+</section>
+
+<section id="video">
+    <h2>Video hoạt động CLB</h2>
+    <div class="video-box">
+        <iframe src="https://www.youtube.com/embed/2Vv-BfVoq4g" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section id="lienhe">
+    <h2>Liên hệ</h2>
+    <p>Email: clbnghethuat@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Câu lạc bộ Nghệ thuật</p>
+</footer>
+
+</body>
+</html>
